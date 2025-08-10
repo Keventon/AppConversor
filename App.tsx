@@ -64,7 +64,10 @@ export default function App() {
   return (
     <View style={styles.container}>
       <StatusBar style="light" />
-      <ScrollView style={styles.scrollView}>
+      <ScrollView
+        style={styles.scrollView}
+        showsVerticalScrollIndicator={false}
+      >
         <View style={styles.content}>
           <View>
             <Text style={styles.title}>Conversor de moedas</Text>
